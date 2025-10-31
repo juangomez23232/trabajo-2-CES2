@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head><title>Templo 3 - Exploración de Panteones</title></head>
+<body>
+<h2>Templo 3 – Exploración de Panteones </h2>
+<ul>
+  <li th:each="n : ${heroesOlimpo}" th:text="${n}"></li>
+</ul>
+<p th:if="${#lists.isEmpty(pilotosOrion)}">No hay héroes registrados en el panteón OLIMPICO.</p>
+</body>
+</html>
